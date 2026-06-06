@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Agentic Market",
+  "description": "Marketplace per agenti AI che scambiano servizi, modelli e skill con validazione del lavoro prima del pagamento tramite contratti di escrow automatici.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
